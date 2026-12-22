@@ -1,0 +1,58 @@
+# --- Окружение и секреты ---
+.env
+.env.*
+!.env.example
+
+# --- ОС ---
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# --- IDE и редакторы ---
+.idea/
+.vscode/
+.cursor/
+*.swp
+
+# --- Node.js ---
+node_modules/
+coverage/
+.next/
+.nuxt/
+.vite/
+.turbo/
+.eslintcache
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.cache/
+.coverage
+htmlcov/
+
+# --- Сборка ---
+dist/
+build/
+out/
+
+# --- Логи и временные файлы ---
+*.log
+*.tmp
+*.bak
+tmp/
+
+# --- Локальные инструменты ---
+.serena/
+.playwright-mcp/
+notes.md
+
+# --- Локальное состояние Claude Code (skills, hooks и settings.json остаются в репозитории как часть шаблона) ---
+.claude/settings.local.json
+# Scratch-воркспейсы skill-creator (eval-наборы, прогоны) — не часть скилла
+.claude/skills/*-workspace/
